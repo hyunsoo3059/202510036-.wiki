@@ -1,3 +1,12 @@
+
+<img width="1126" height="952" alt="image" src="https://github.com/user-attachments/assets/064ac2c9-2d54-4fa0-8a0b-2dd1e3ddcb7d" />
+<img width="1285" height="935" alt="image" src="https://github.com/user-attachments/assets/0f51aaf8-b657-4991-b6db-022e8279d435" />
+
+
+
+
+
+
 ##개념정리
 ### 1. 관계 스키마 vs 속성: 관계 스키마와 속석의 차이점
 - 관계 스키마는 테이블의 설계도 같은 것이다. 이 테이블에 어떤 칼럼이 있고, 데이터가 어떤 형태로 들어가는지 정해주는 구조라고 보면 된다. 반면 속성은 그 설계도 안에 있는 하나하나의 칼럼이다. 예를 들어 학생 테이블이 있으면, 이름,학번,학과 같은 것들이 속성이다.
